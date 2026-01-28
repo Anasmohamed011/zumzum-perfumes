@@ -1,0 +1,21 @@
+
+{
+  "name": "zumzum-perfumes",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "13.5.2",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "tailwindcss": "^3.3.2",
+    "gsap": "^3.13.0",
+    "lottie-react": "^2.3.0",
+    "axios": "^1.5.0",
+    "i18next": "^23.3.1",
+    "react-i18next": "^13.1.0"
+  }
+}
